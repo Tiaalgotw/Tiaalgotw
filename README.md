@@ -1,13 +1,7 @@
 # Hi 👋, I'm Tiago Malta
 
-🚀 **Full-Stack Developer | avascript, Go, React, Node.js | MongoDB, MySQL, SQL Server | Git, Github|**  
+🚀 **Full-Stack Developer | Javascript, Go, React, Node.js | MongoDB, MySQL, SQL Server | Git, Github|**  
 🇧🇷 Brazil
-
-I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
-I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
-
-I also create content and share knowledge on **software development, SaaS, and tech entrepreneurship**.
-
 ---
 
 ## 🌐 Where to find me
@@ -26,15 +20,6 @@ I also create content and share knowledge on **software development, SaaS, and t
 
 ---
 
-## 🧠 What I do
-
--   🏗️ SaaS & High-scale systems
--   🧩 Clean architecture & system design
--   🔐 Secure APIs & authentication
--   🤖 Automation & integrations
--   📊 Dashboards & analytics
-
----
 
 ## 🛠️ Tech Stack
 
@@ -73,7 +58,7 @@ I also create content and share knowledge on **software development, SaaS, and t
 
 ---
 
-## 🚀 Philosophy
+## 🚀 Mindset
 
 > _"Don't give up on something you thing everyday"
 
